@@ -1,6 +1,6 @@
 {
   "name": "movie-app",
-  "homepage": "https://Nathanim1919.github.io",
+  "homepage": "https://Nathanim1919.github.io/movie-app",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -17,8 +17,8 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
     "test": "react-scripts test",
